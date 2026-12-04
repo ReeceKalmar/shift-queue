@@ -1,0 +1,6 @@
+[
+  {"id":"y1","thread":"T-Y","channel":"sms","kind":"inbound","minute":8},
+  {"id":"x1","thread":"T-X","channel":"sms","kind":"inbound","minute":2},
+  {"id":"x3","thread":"T-X","channel":"webchat","kind":"inbound","minute":8},
+  {"id":"x2","thread":"T-X","channel":"sms","kind":"reply","minute":8}
+]
